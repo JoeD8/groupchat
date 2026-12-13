@@ -1188,7 +1188,7 @@
 
       <div class="composer-wrap">
         <div class="composer-inner">
-          <textarea id="composerInput" rows="1" placeholder="Message #chat..."></textarea>
+          <textarea id="composerInput" rows="1" placeholder="Message..."></textarea>
           <button id="sendBtn" class="btn-primary btn-send-icon" type="button" aria-label="Send message" title="Send">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
           </button>
@@ -1990,7 +1990,7 @@ Instructions:
 
         el.chatTitle.textContent = chat.title || 'New Chat';
         el.modelSubtitle.textContent = settings.model || 'z-ai/glm-5.3-flash';
-        el.composerInput.placeholder = `Message #${chat.title || 'chat'}...`;
+        el.composerInput.placeholder = `Message...`;
 
         const { stats } = buildTrimmedPayload(chat.messages);
         el.contextPillText.textContent = stats.condensedTurns > 0
