@@ -1260,7 +1260,7 @@
             </div>
           </div>
           <div class="field">
-            <label for="autoMaxMinInput">Auto Mode Max Timer (1â€“10 min)</label>
+            <label for="autoMaxMinInput">Auto Mode Max Timer (1–10 min)</label>
             <div class="range-row">
               <input id="autoMaxMinInput" type="range" min="1" max="10" step="1" />
               <span id="autoMaxMinVal" class="range-val">5m</span>
@@ -1347,14 +1347,14 @@
       </div>
       <div class="modal-body">
         <div id="emojiGrid" class="emoji-grid">
-          <button type="button" class="emoji-btn" data-emoji="ðŸ‘">ðŸ‘</button>
-          <button type="button" class="emoji-btn" data-emoji="â¤ï¸">â¤ï¸</button>
-          <button type="button" class="emoji-btn" data-emoji="ðŸ˜‚">ðŸ˜‚</button>
-          <button type="button" class="emoji-btn" data-emoji="ðŸ˜®">ðŸ˜®</button>
-          <button type="button" class="emoji-btn" data-emoji="ðŸ”¥">ðŸ”¥</button>
-          <button type="button" class="emoji-btn" data-emoji="ðŸ¤”">ðŸ¤”</button>
-          <button type="button" class="emoji-btn" data-emoji="ðŸ˜¢">ðŸ˜¢</button>
-          <button type="button" class="emoji-btn" data-emoji="ðŸŽ‰">ðŸŽ‰</button>
+          <button type="button" class="emoji-btn" data-emoji="👍">👍</button>
+          <button type="button" class="emoji-btn" data-emoji="❤️">❤️</button>
+          <button type="button" class="emoji-btn" data-emoji="😂">😂</button>
+          <button type="button" class="emoji-btn" data-emoji="😮">😮</button>
+          <button type="button" class="emoji-btn" data-emoji="🔥">🔥</button>
+          <button type="button" class="emoji-btn" data-emoji="🤔">🤔</button>
+          <button type="button" class="emoji-btn" data-emoji="😢">😢</button>
+          <button type="button" class="emoji-btn" data-emoji="🎉">🎉</button>
         </div>
         <div class="input-row">
           <input id="customEmojiInput" type="text" placeholder="Or paste any emoji..." autocomplete="off" />
@@ -1378,25 +1378,25 @@
           <div id="avatarPreviewBox" class="avatar-preview-box">U</div>
           <div class="field" style="flex:1;">
             <label for="avatarUrlInput">Image URL or Emoji</label>
-            <input id="avatarUrlInput" type="text" placeholder="https://... or ðŸ¤–" />
+            <input id="avatarUrlInput" type="text" placeholder="https://... or 🤖" />
             <div class="field-hint">Leave blank for default colored initials.</div>
           </div>
         </div>
         <div class="field">
           <label>Quick Presets</label>
           <div id="avatarPresetGrid" class="avatar-preset-grid">
-            <button type="button" class="avatar-preset-btn" data-avatar="" title="Reset to Initials">â†º</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ¤–">ðŸ¤–</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ¦Š">ðŸ¦Š</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ±">ðŸ±</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ¦‰">ðŸ¦‰</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ‘¾">ðŸ‘¾</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ§™">ðŸ§™</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ•¶ï¸">ðŸ•¶ï¸</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="ðŸŽ§">ðŸŽ§</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="â˜•">â˜•</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="âš¡">âš¡</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="ðŸŒ™">ðŸŒ™</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="" title="Reset to Initials">↺</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="🤖">🤖</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="🦊">🦊</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="🐱">🐱</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="🦉">🦉</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="👾">👾</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="🧙">🧙</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="🕶️">🕶️</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="🎧">🎧</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="☕">☕</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="⚡">⚡</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="🌙">🌙</button>
           </div>
         </div>
       </div>
@@ -1457,7 +1457,7 @@
 Instructions:
 1. The user ({user_name}) is a real participant who can join the chat or give scene/character directions in [brackets] or (parentheses). Never speak for {user_name}.
 2. Each assistant turn MUST contain multiple chat messages (typically 2 to 6 messages) from one or more characters so the room feels lively and natural.
-3. Output ONLY newline-delimited JSON objectsâ€”one message per line. Do NOT wrap output in Markdown code blocks and do NOT add commentary outside the JSON objects.
+3. Output ONLY newline-delimited JSON objects—one message per line. Do NOT wrap output in Markdown code blocks and do NOT add commentary outside the JSON objects.
 4. Format every message as: {"from": "CharacterName", "content": "Message text here"}
 5. Keep messages conversational, varied in length, and true to each character's voice. Messages from {user_name} in the history are formatted as "{user_name}: message".`;
 
@@ -1654,7 +1654,7 @@ Instructions:
         const firstUser = chat.messages.find(m => m.role === 'user' && (m.content || '').trim());
         if (firstUser) {
           const clean = firstUser.content.replace(/\[\s*system\s+.*?\]/gi, '').trim();
-          chat.title = (clean || 'New Chat').slice(0, 36) + (clean.length > 36 ? 'â€¦' : '');
+          chat.title = (clean || 'New Chat').slice(0, 36) + (clean.length > 36 ? '…' : '');
         } else {
           chat.title = 'New Chat';
         }
@@ -1765,7 +1765,7 @@ Instructions:
       function truncateMiddle(text, maxLen = 400) {
         if (!text || text.length <= maxLen) return text || '';
         const half = Math.floor(maxLen / 2);
-        return text.slice(0, half).trimEnd() + ' â€¦ ' + text.slice(-half).trimStart();
+        return text.slice(0, half).trimEnd() + ' … ' + text.slice(-half).trimStart();
       }
 
       function groupMessagesIntoTurns(rawMessages) {
@@ -1998,7 +1998,7 @@ Instructions:
 
         const { stats } = buildTrimmedPayload(chat.messages);
         el.contextPillText.textContent = stats.condensedTurns > 0
-          ? `${stats.recentTurns}t full Â· ${stats.condensedTurns}t cond.`
+          ? `${stats.recentTurns}t full · ${stats.condensedTurns}t cond.`
           : `${stats.rawMessages} msg${stats.rawMessages === 1 ? '' : 's'}`;
 
         el.messagesInner.innerHTML = '';
@@ -2195,7 +2195,7 @@ Instructions:
           const reactBtn = document.createElement('button');
           reactBtn.type = 'button';
           reactBtn.className = 'toolbar-btn';
-          reactBtn.textContent = 'ðŸ˜Š+';
+          reactBtn.textContent = '😊+';
           reactBtn.title = 'Add reaction';
           reactBtn.dataset.action = 'open-react';
           reactBtn.dataset.msgId = msg.id;
@@ -2645,11 +2645,11 @@ Instructions:
         const isTyping = document.activeElement === el.composerInput && el.composerInput.value.trim().length > 0;
 
         if (isBusy) {
-          el.sidebarStatusText.textContent = 'Auto Â· chatting...';
+          el.sidebarStatusText.textContent = 'Auto · chatting...';
         } else if (isTyping) {
-          el.sidebarStatusText.textContent = 'Auto Â· paused (typing)';
+          el.sidebarStatusText.textContent = 'Auto · paused (typing)';
         } else {
-          el.sidebarStatusText.textContent = `Auto Â· next in ${autoState.countdownSec}s`;
+          el.sidebarStatusText.textContent = `Auto · next in ${autoState.countdownSec}s`;
         }
       }
 
@@ -2740,7 +2740,7 @@ Instructions:
         el.contextSummary.textContent = `Messages: ${stats.rawMessages} | Turns: ${stats.totalTurns} (Dropped: ${stats.droppedTurns}, Condensed: ${stats.condensedTurns}, Full recent: ${stats.recentTurns}) | API payload messages: ${messages.length}`;
         el.contextPreviewPre.textContent = messages
           .map((m, i) => `[${i + 1}] ${m.role.toUpperCase()}:\n${m.content}`)
-          .join('\n\nâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€\n\n');
+          .join('\n\n────────────────────────\n\n');
         el.contextModal.classList.add('open');
       }
 
