@@ -1163,6 +1163,9 @@
           <button id="contextBtn" class="pill-btn hide-xs" type="button" title="Inspect condensed prompt context">
             <span id="contextPillText">0 msgs</span>
           </button>
+          <button id="replayBtn" class="icon-btn" type="button" title="Replay all messages in this chat" aria-label="Replay chat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="11 19 2 12 11 5 11 19"/><polygon points="22 19 13 12 22 5 22 19"/></svg>
+          </button>
           <button id="nudgeBtn" class="icon-btn" type="button" title="Generate next AI turn now" aria-label="Generate next turn">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/></svg>
           </button>
@@ -1257,7 +1260,7 @@
             </div>
           </div>
           <div class="field">
-            <label for="autoMaxMinInput">Auto Mode Max Timer (1–10 min)</label>
+            <label for="autoMaxMinInput">Auto Mode Max Timer (1â€“10 min)</label>
             <div class="range-row">
               <input id="autoMaxMinInput" type="range" min="1" max="10" step="1" />
               <span id="autoMaxMinVal" class="range-val">5m</span>
@@ -1344,14 +1347,14 @@
       </div>
       <div class="modal-body">
         <div id="emojiGrid" class="emoji-grid">
-          <button type="button" class="emoji-btn" data-emoji="👍">👍</button>
-          <button type="button" class="emoji-btn" data-emoji="❤️">❤️</button>
-          <button type="button" class="emoji-btn" data-emoji="😂">😂</button>
-          <button type="button" class="emoji-btn" data-emoji="😮">😮</button>
-          <button type="button" class="emoji-btn" data-emoji="🔥">🔥</button>
-          <button type="button" class="emoji-btn" data-emoji="🤔">🤔</button>
-          <button type="button" class="emoji-btn" data-emoji="😢">😢</button>
-          <button type="button" class="emoji-btn" data-emoji="🎉">🎉</button>
+          <button type="button" class="emoji-btn" data-emoji="ðŸ‘">ðŸ‘</button>
+          <button type="button" class="emoji-btn" data-emoji="â¤ï¸">â¤ï¸</button>
+          <button type="button" class="emoji-btn" data-emoji="ðŸ˜‚">ðŸ˜‚</button>
+          <button type="button" class="emoji-btn" data-emoji="ðŸ˜®">ðŸ˜®</button>
+          <button type="button" class="emoji-btn" data-emoji="ðŸ”¥">ðŸ”¥</button>
+          <button type="button" class="emoji-btn" data-emoji="ðŸ¤”">ðŸ¤”</button>
+          <button type="button" class="emoji-btn" data-emoji="ðŸ˜¢">ðŸ˜¢</button>
+          <button type="button" class="emoji-btn" data-emoji="ðŸŽ‰">ðŸŽ‰</button>
         </div>
         <div class="input-row">
           <input id="customEmojiInput" type="text" placeholder="Or paste any emoji..." autocomplete="off" />
@@ -1375,25 +1378,25 @@
           <div id="avatarPreviewBox" class="avatar-preview-box">U</div>
           <div class="field" style="flex:1;">
             <label for="avatarUrlInput">Image URL or Emoji</label>
-            <input id="avatarUrlInput" type="text" placeholder="https://... or 🤖" />
+            <input id="avatarUrlInput" type="text" placeholder="https://... or ðŸ¤–" />
             <div class="field-hint">Leave blank for default colored initials.</div>
           </div>
         </div>
         <div class="field">
           <label>Quick Presets</label>
           <div id="avatarPresetGrid" class="avatar-preset-grid">
-            <button type="button" class="avatar-preset-btn" data-avatar="" title="Reset to Initials">↺</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="🤖">🤖</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="🦊">🦊</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="🐱">🐱</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="🦉">🦉</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="👾">👾</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="🧙">🧙</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="🕶️">🕶️</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="🎧">🎧</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="☕">☕</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="⚡">⚡</button>
-            <button type="button" class="avatar-preset-btn" data-avatar="🌙">🌙</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="" title="Reset to Initials">â†º</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ¤–">ðŸ¤–</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ¦Š">ðŸ¦Š</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ±">ðŸ±</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ¦‰">ðŸ¦‰</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ‘¾">ðŸ‘¾</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ§™">ðŸ§™</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="ðŸ•¶ï¸">ðŸ•¶ï¸</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="ðŸŽ§">ðŸŽ§</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="â˜•">â˜•</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="âš¡">âš¡</button>
+            <button type="button" class="avatar-preset-btn" data-avatar="ðŸŒ™">ðŸŒ™</button>
           </div>
         </div>
       </div>
@@ -1454,7 +1457,7 @@
 Instructions:
 1. The user ({user_name}) is a real participant who can join the chat or give scene/character directions in [brackets] or (parentheses). Never speak for {user_name}.
 2. Each assistant turn MUST contain multiple chat messages (typically 2 to 6 messages) from one or more characters so the room feels lively and natural.
-3. Output ONLY newline-delimited JSON objects—one message per line. Do NOT wrap output in Markdown code blocks and do NOT add commentary outside the JSON objects.
+3. Output ONLY newline-delimited JSON objectsâ€”one message per line. Do NOT wrap output in Markdown code blocks and do NOT add commentary outside the JSON objects.
 4. Format every message as: {"from": "CharacterName", "content": "Message text here"}
 5. Keep messages conversational, varied in length, and true to each character's voice. Messages from {user_name} in the history are formatted as "{user_name}: message".`;
 
@@ -1524,6 +1527,7 @@ Instructions:
         autoBtnLabel: document.getElementById('autoBtnLabel'),
         contextBtn: document.getElementById('contextBtn'),
         contextPillText: document.getElementById('contextPillText'),
+        replayBtn: document.getElementById('replayBtn'),
         nudgeBtn: document.getElementById('nudgeBtn'),
         addManualBtn: document.getElementById('addManualBtn'),
         settingsBtn: document.getElementById('settingsBtn'),
@@ -1650,7 +1654,7 @@ Instructions:
         const firstUser = chat.messages.find(m => m.role === 'user' && (m.content || '').trim());
         if (firstUser) {
           const clean = firstUser.content.replace(/\[\s*system\s+.*?\]/gi, '').trim();
-          chat.title = (clean || 'New Chat').slice(0, 36) + (clean.length > 36 ? '…' : '');
+          chat.title = (clean || 'New Chat').slice(0, 36) + (clean.length > 36 ? 'â€¦' : '');
         } else {
           chat.title = 'New Chat';
         }
@@ -1680,7 +1684,7 @@ Instructions:
         };
         chats.unshift(chat);
         if (switchTo) {
-          clearQueue();
+          flushQueueImmediately();
           activeChatId = chat.id;
           editingMsgId = null;
         }
@@ -1761,7 +1765,7 @@ Instructions:
       function truncateMiddle(text, maxLen = 400) {
         if (!text || text.length <= maxLen) return text || '';
         const half = Math.floor(maxLen / 2);
-        return text.slice(0, half).trimEnd() + ' … ' + text.slice(-half).trimStart();
+        return text.slice(0, half).trimEnd() + ' â€¦ ' + text.slice(-half).trimStart();
       }
 
       function groupMessagesIntoTurns(rawMessages) {
@@ -1994,12 +1998,15 @@ Instructions:
 
         const { stats } = buildTrimmedPayload(chat.messages);
         el.contextPillText.textContent = stats.condensedTurns > 0
-          ? `${stats.recentTurns}t full · ${stats.condensedTurns}t cond.`
+          ? `${stats.recentTurns}t full Â· ${stats.condensedTurns}t cond.`
           : `${stats.rawMessages} msg${stats.rawMessages === 1 ? '' : 's'}`;
 
         el.messagesInner.innerHTML = '';
 
         if (chat.messages.length === 0) {
+          if (isProcessingQueue || incomingQueue.some(it => it.chatId === chat.id)) {
+            return;
+          }
           const empty = document.createElement('div');
           empty.className = 'empty-state';
           empty.innerHTML = `
@@ -2188,7 +2195,7 @@ Instructions:
           const reactBtn = document.createElement('button');
           reactBtn.type = 'button';
           reactBtn.className = 'toolbar-btn';
-          reactBtn.textContent = '😊+';
+          reactBtn.textContent = 'ðŸ˜Š+';
           reactBtn.title = 'Add reaction';
           reactBtn.dataset.action = 'open-react';
           reactBtn.dataset.msgId = msg.id;
@@ -2260,7 +2267,15 @@ Instructions:
       }
 
       function enqueueIncomingMessage(chatId, item) {
-        incomingQueue.push({ chatId, author: item.author, content: item.content });
+        incomingQueue.push({
+          chatId,
+          id: item.id,
+          role: item.role || 'assistant',
+          author: item.author,
+          content: item.content,
+          timestamp: item.timestamp,
+          reactions: item.reactions
+        });
         if (!isProcessingQueue) {
           processQueueNext(true);
         }
@@ -2284,15 +2299,52 @@ Instructions:
         const targetChat = chats.find(c => c.id === item.chatId);
         if (!targetChat) return;
         targetChat.messages.push({
-          id: uid('msg'),
-          role: 'assistant',
+          id: item.id || uid('msg'),
+          role: item.role || 'assistant',
           author: item.author,
           content: item.content,
-          timestamp: new Date().toISOString(),
-          reactions: []
+          timestamp: item.timestamp || new Date().toISOString(),
+          reactions: Array.isArray(item.reactions) ? item.reactions : []
         });
         targetChat.updatedAt = Date.now();
         previousDisplayedLen = (item.content || '').length;
+      }
+
+      function replayActiveChat() {
+        const chat = getActiveChat();
+        if (!chat) return;
+        if (activeAbortController) {
+          activeAbortController.abort();
+        }
+        const pendingForChat = incomingQueue.filter(it => it.chatId === chat.id);
+        clearQueue();
+
+        const toReplay = [...chat.messages, ...pendingForChat];
+        if (toReplay.length === 0) {
+          showToast('No messages to replay');
+          return;
+        }
+
+        chat.messages = [];
+        editingMsgId = null;
+        previousDisplayedLen = 0;
+
+        for (const msg of toReplay) {
+          incomingQueue.push({
+            chatId: chat.id,
+            id: msg.id,
+            role: msg.role || 'assistant',
+            author: msg.author || (msg.role === 'user' ? (settings.userName || 'User') : msg.role === 'system' ? 'System' : 'Participant'),
+            content: msg.content,
+            timestamp: msg.timestamp,
+            reactions: Array.isArray(msg.reactions) ? msg.reactions : []
+          });
+        }
+
+        persistChats();
+        renderAll();
+        showToast(`Replaying ${toReplay.length} message${toReplay.length === 1 ? '' : 's'}`);
+        processQueueNext(true);
       }
 
       function processQueueNext(isFirstInBurst = false) {
@@ -2318,8 +2370,9 @@ Instructions:
         }
 
         if (waitMs > 300 && nextItem.chatId === activeChatId) {
-          applyAvatarToElement(el.typingAvatar, nextItem.author);
-          el.typingLabel.textContent = `${nextItem.author} is typing...`;
+          const isSys = nextItem.role === 'system';
+          applyAvatarToElement(el.typingAvatar, nextItem.author, isSys);
+          el.typingLabel.textContent = isSys ? 'System note...' : `${nextItem.author} is typing...`;
           el.typingBar.classList.add('visible');
         } else {
           el.typingBar.classList.remove('visible');
@@ -2592,11 +2645,11 @@ Instructions:
         const isTyping = document.activeElement === el.composerInput && el.composerInput.value.trim().length > 0;
 
         if (isBusy) {
-          el.sidebarStatusText.textContent = 'Auto · chatting...';
+          el.sidebarStatusText.textContent = 'Auto Â· chatting...';
         } else if (isTyping) {
-          el.sidebarStatusText.textContent = 'Auto · paused (typing)';
+          el.sidebarStatusText.textContent = 'Auto Â· paused (typing)';
         } else {
-          el.sidebarStatusText.textContent = `Auto · next in ${autoState.countdownSec}s`;
+          el.sidebarStatusText.textContent = `Auto Â· next in ${autoState.countdownSec}s`;
         }
       }
 
@@ -2687,7 +2740,7 @@ Instructions:
         el.contextSummary.textContent = `Messages: ${stats.rawMessages} | Turns: ${stats.totalTurns} (Dropped: ${stats.droppedTurns}, Condensed: ${stats.condensedTurns}, Full recent: ${stats.recentTurns}) | API payload messages: ${messages.length}`;
         el.contextPreviewPre.textContent = messages
           .map((m, i) => `[${i + 1}] ${m.role.toUpperCase()}:\n${m.content}`)
-          .join('\n\n────────────────────────\n\n');
+          .join('\n\nâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€\n\n');
         el.contextModal.classList.add('open');
       }
 
@@ -2809,7 +2862,7 @@ Instructions:
 
         const item = e.target.closest('.chat-item');
         if (item && item.dataset.chatId) {
-          clearQueue();
+          flushQueueImmediately();
           activeChatId = item.dataset.chatId;
           editingMsgId = null;
           persistChats();
@@ -2981,10 +3034,21 @@ Instructions:
       });
       el.sendBtn.addEventListener('click', handleSend);
 
+      el.replayBtn.addEventListener('click', replayActiveChat);
+
       el.nudgeBtn.addEventListener('click', () => {
         const chat = getActiveChat();
         if (!chat || activeAbortController) return;
         requestOpenRouterTurn(chat, true);
+      });
+
+      window.addEventListener('beforeunload', () => {
+        if (incomingQueue.length > 0) {
+          while (incomingQueue.length > 0) {
+            commitQueueItem(incomingQueue.shift());
+          }
+          persistChats();
+        }
       });
 
       el.autoToggleBtn.addEventListener('click', () => setAutoMode(!autoState.enabled));
