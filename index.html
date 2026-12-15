@@ -1152,7 +1152,7 @@
               <span class="topbar-hash">#</span>
               <div id="chatTitle" class="topbar-title">New Chat</div>
             </div>
-            <div id="modelSubtitle" class="topbar-sub">z-ai/glm-5.3-flash</div>
+            <div id="modelSubtitle" class="topbar-sub">z-ai/glm-5.3-flash:floor</div>
           </div>
         </div>
         <div class="topbar-right">
@@ -1219,7 +1219,7 @@
         <div class="grid-2">
           <div class="field">
             <label for="modelInput">Model</label>
-            <input id="modelInput" type="text" placeholder="z-ai/glm-5.3-flash" />
+            <input id="modelInput" type="text" placeholder="z-ai/glm-5.3-flash:floor" />
           </div>
           <div class="field">
             <label for="reasoningSelect">Reasoning Effort</label>
@@ -1460,7 +1460,7 @@ Instructions:
 
       const DEFAULT_SETTINGS = {
         apiKey: '',
-        model: 'z-ai/glm-5.3-flash',
+        model: 'z-ai/glm-5.3-flash:floor',
         reasoningEffort: 'low',
         userName: 'User',
         typingSpeed: 1.8,
@@ -1989,7 +1989,7 @@ Instructions:
         if (!chat) return;
 
         el.chatTitle.textContent = chat.title || 'New Chat';
-        el.modelSubtitle.textContent = settings.model || 'z-ai/glm-5.3-flash';
+        el.modelSubtitle.textContent = settings.model || 'z-ai/glm-5.3-flash:floor';
         el.composerInput.placeholder = `Message...`;
 
         const { stats } = buildTrimmedPayload(chat.messages);
@@ -2379,7 +2379,7 @@ Instructions:
         }
 
         const payload = {
-          model: (settings.model || 'z-ai/glm-5.3-flash').trim(),
+          model: (settings.model || 'z-ai/glm-5.3-flash:floor').trim(),
           messages: apiMessages,
           stream: true
         };
@@ -2647,7 +2647,7 @@ Instructions:
         el.apiKeyInput.value = settings.apiKey || '';
         el.apiKeyInput.type = 'password';
         el.toggleKeyBtn.textContent = 'Show';
-        el.modelInput.value = settings.model || 'z-ai/glm-5.3-flash';
+        el.modelInput.value = settings.model || 'z-ai/glm-5.3-flash:floor';
         el.reasoningSelect.value = settings.reasoningEffort || 'low';
         el.userNameInput.value = settings.userName || 'User';
         el.typingSpeedInput.value = settings.typingSpeed ?? 1.8;
@@ -2907,7 +2907,7 @@ Instructions:
           delete settings.avatarMap[oldName];
         }
         settings.apiKey = el.apiKeyInput.value.trim();
-        settings.model = el.modelInput.value.trim() || 'z-ai/glm-5.3-flash';
+        settings.model = el.modelInput.value.trim() || 'z-ai/glm-5.3-flash:floor';
         settings.reasoningEffort = el.reasoningSelect.value;
         settings.userName = newName;
         settings.typingSpeed = Math.min(5, Math.max(0.5, Number(el.typingSpeedInput.value) || 1.8));
